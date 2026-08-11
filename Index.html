@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Das Berliner Hotel — Bulenga, Kampala, Uganda</title>
+<meta name="description" content="Das Berliner Hotel: a German-inspired retreat on the edge of Kampala. Garden rooms and cottages, event and wedding grounds, and easy reach of the Entebbe Expressway.">
+<meta property="og:title" content="Das Berliner Hotel — Bulenga, Kampala">
+<meta property="og:description" content="A German-inspired retreat on the edge of Kampala. Garden rooms, cottages, and event grounds at the start of the Entebbe Expressway.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dasberlinerhotel.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Das Berliner Hotel",
+  "description": "German-inspired hotel in Bulenga, on the edge of Kampala, Uganda, with garden cottages, event grounds, and dining.",
+  "telephone": "+256200960121",
+  "email": "info@dasberlinerhotel.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8km Kampala–Mityana Road, Bulenga",
+    "addressLocality": "Kampala",
+    "addressCountry": "UG"
+  },
+  "starRating": { "@type": "Rating", "ratingValue": "3" },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Free WiFi" },
+    { "@type": "LocationFeatureSpecification", "name": "Free private parking" },
+    { "@type": "LocationFeatureSpecification", "name": "Restaurant" },
+    { "@type": "LocationFeatureSpecification", "name": "Bar" },
+    { "@type": "LocationFeatureSpecification", "name": "Garden" },
+    { "@type": "LocationFeatureSpecification", "name": "Event & banquet space" }
+  ]
+}
+</script>
+<style>
+  :root{
+    --paper:#F3EBDD;
+    --paper-deep:#EBE0CC;
+    --ink:#24201B;
+    --ink-soft:#57503F;
+    --terracotta:#B54B2C;
+    --forest:#3F4F3A;
+    --brass:#A67C3D;
+    --line:#D9C9A8;
+    --white:#FFFCF6;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    letter-spacing:-0.01em;
+    margin:0;
+    color:var(--ink);
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  @media(max-width:640px){ .wrap{padding:0 20px;} }
+
+  /* ---------- Fachwerk signature motif ---------- */
+  .brace{
+    position:absolute; pointer-events:none;
+  }
+  .brace svg{display:block; width:100%; height:100%;}
+  .eyebrow{
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--brass);
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px; background:var(--brass);
+    display:inline-block;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:20px 0;
+    transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
+  }
+  header .wrap{display:flex; align-items:center; justify-content:space-between;}
+  header.scrolled{
+    background:rgba(243,235,221,0.96);
+    backdrop-filter:blur(6px);
+    padding:12px 0;
+    box-shadow:0 1px 0 var(--line);
+  }
+  .logo{
+    font-family:'Fraunces', serif;
+    font-size:20px;
+    font-weight:500;
+    color:var(--white);
+    letter-spacing:0.01em;
+    text-decoration:none;
+    transition:color .4s ease;
+  }
+  header.scrolled .logo{ color:var(--ink); }
+  .logo em{font-style:italic; color:var(--brass);}
+  nav.primary{display:flex; align-items:center; gap:34px;}
+  nav.primary a{
+    font-size:13px; text-decoration:none; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--white); font-weight:500;
+    transition:color .4s ease, opacity .2s ease;
+    opacity:0.92;
+  }
+  nav.primary a:hover{opacity:1; color:var(--brass);}
+  header.scrolled nav.primary a{color:var(--ink-soft);}
+  header.scrolled nav.primary a:hover{color:var(--terracotta);}
+  .btn{
+    display:inline-block;
+    padding:12px 24px;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    text-decoration:none;
+    border:1px solid var(--terracotta);
+    color:var(--white);
+    background:var(--terracotta);
+    transition:background .25s ease, color .25s ease, border-color .25s ease;
+  }
+  .btn:hover{background:transparent; color:var(--terracotta);}
+  .btn-outline{
+    background:transparent; color:var(--ink); border:1px solid var(--ink);
+  }
+  .btn-outline:hover{background:var(--ink); color:var(--white);}
+  .nav-toggle{display:none; background:none; border:0; cursor:pointer; padding:6px;}
+  .nav-toggle span{display:block; width:24px; height:2px; background:var(--white); margin:5px 0; transition:.3s;}
+  header.scrolled .nav-toggle span{background:var(--ink);}
+
+  @media(max-width:920px){
+    nav.primary{
+      position:fixed; inset:0 0 0 auto; width:min(320px,84vw); height:100vh;
+      background:var(--ink); flex-direction:column; align-items:flex-start;
+      padding:100px 32px 40px; gap:26px;
+      transform:translateX(100%); transition:transform .4s ease;
+    }
+    nav.primary.open{transform:translateX(0);}
+    nav.primary a{color:var(--paper); font-size:15px;}
+    nav.primary .btn{margin-top:10px;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; min-height:100svh;
+    display:flex; align-items:flex-end;
+    background:var(--ink);
+    overflow:hidden;
+  }
+  .hero-img{
+    position:absolute; inset:0;
+    background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=80') center/cover;
+    animation:kb 26s ease-in-out infinite alternate;
+  }
+  @keyframes kb{
+    0%{transform:scale(1.02) translate(0,0);}
+    100%{transform:scale(1.14) translate(-1.5%,-1%);}
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(36,32,27,.35) 0%, rgba(36,32,27,.15) 40%, rgba(36,32,27,.88) 100%);
+  }
+  .hero-brace{
+    position:absolute; top:60px; left:50%; transform:translateX(-50%);
+    width:min(720px,86vw); height:220px; opacity:.55; z-index:2;
+  }
+  .hero-content{
+    position:relative; z-index:3; width:100%;
+    padding:0 0 90px;
+  }
+  .hero-content .wrap{max-width:820px;}
+  .hero-content .eyebrow{color:var(--brass); margin-bottom:22px;}
+  .hero-content .eyebrow::before{background:var(--brass);}
+  .hero h1{
+    font-size:clamp(38px,6.2vw,68px);
+    color:var(--white);
+    line-height:1.04;
+  }
+  .hero h1 em{font-style:italic; color:var(--brass); font-weight:400;}
+  .hero p.lede{
+    color:var(--paper); opacity:.86; font-size:17px; max-width:520px;
+    margin:22px 0 34px; font-weight:300;
+  }
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap;}
+
+  /* Booking bar */
+  .booking-bar{
+    position:relative; z-index:3;
+    background:var(--white);
+    border-top:1px solid var(--line);
+  }
+  .booking-bar .wrap{
+    display:grid; grid-template-columns:1fr 1fr 1fr 1fr auto;
+    gap:0; align-items:stretch;
+  }
+  .bfield{
+    padding:20px 24px; border-right:1px solid var(--line);
+  }
+  .bfield:last-of-type{border-right:none;}
+  .bfield label{
+    display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--brass); font-weight:600; margin-bottom:6px;
+  }
+  .bfield input, .bfield select{
+    border:none; background:none; font-family:'IBM Plex Sans',sans-serif;
+    font-size:15px; color:var(--ink); width:100%; padding:0; font-weight:500;
+  }
+  .bfield input:focus, .bfield select:focus{outline:2px solid var(--terracotta); outline-offset:3px;}
+  .booking-bar .btn{
+    border:none; border-radius:0; padding:0 34px; font-size:13px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  @media(max-width:920px){
+    .booking-bar .wrap{grid-template-columns:1fr 1fr; padding:0;}
+    .bfield{border-bottom:1px solid var(--line);}
+    .booking-bar .btn{grid-column:1/-1; padding:18px;}
+  }
+
+  /* ---------- Sections generic ---------- */
+  section{padding:110px 0;}
+  @media(max-width:640px){ section{padding:74px 0;} }
+  .section-head{max-width:640px; margin-bottom:56px;}
+  .section-head h2{font-size:clamp(28px,4vw,42px); margin-top:16px;}
+  .section-head p{color:var(--ink-soft); margin-top:16px; font-size:16.5px;}
+
+  .divider{
+    height:70px; position:relative; overflow:hidden;
+  }
+  .divider svg{width:100%; height:100%; display:block;}
+
+  /* ---------- Intro ---------- */
+  .intro{background:var(--white);}
+  .intro-grid{
+    display:grid; grid-template-columns:1.1fr .9fr; gap:70px; align-items:center;
+  }
+  .intro-grid img{
+    aspect-ratio:4/5; object-fit:cover; width:100%;
+  }
+  .fact-row{display:flex; gap:30px; margin-top:34px; flex-wrap:wrap;}
+  .fact{border-left:2px solid var(--terracotta); padding-left:14px;}
+  .fact .num{font-family:'Fraunces',serif; font-size:26px; display:block;}
+  .fact .lbl{font-size:12.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.06em;}
+  @media(max-width:860px){ .intro-grid{grid-template-columns:1fr;} }
+
+  /* ---------- Rooms ---------- */
+  .rooms{background:var(--paper);}
+  .room-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line);
+  }
+  .room-card{background:var(--white); position:relative;}
+  .room-card .img{aspect-ratio:5/4; overflow:hidden;}
+  .room-card .img img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease;}
+  .room-card:hover .img img{transform:scale(1.06);}
+  .room-card .body{padding:26px 26px 30px;}
+  .room-card h3{font-size:20px; margin-bottom:8px;}
+  .room-card p{color:var(--ink-soft); font-size:14.5px; margin:0 0 18px;}
+  .room-meta{display:flex; gap:16px; font-size:12.5px; color:var(--brass); text-transform:uppercase; letter-spacing:.05em; margin-bottom:20px; font-weight:600;}
+  .room-card .links{display:flex; gap:18px; font-size:13px; font-weight:600;}
+  .room-card .links a{text-decoration:none; border-bottom:1px solid var(--terracotta); padding-bottom:2px; color:var(--terracotta);}
+  @media(max-width:920px){ .room-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:600px){ .room-grid{grid-template-columns:1fr;} }
+  .confirm-note{
+    margin-top:40px; font-size:13px; color:var(--ink-soft); font-style:italic;
+    border-top:1px solid var(--line); padding-top:18px;
+  }
+
+  /* ---------- Dining ---------- */
+  .dining{background:var(--ink); color:var(--paper);}
+  .dining .section-head p{color:#C9BFA9;}
+  .dining .eyebrow{color:var(--brass);}
+  .dining .eyebrow::before{background:var(--brass);}
+  .dining-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  .dining-grid img{aspect-ratio:6/5; object-fit:cover; width:100%;}
+  .dining-list{list-style:none; margin:26px 0 0; padding:0;}
+  .dining-list li{
+    display:flex; justify-content:space-between; padding:14px 0;
+    border-bottom:1px solid rgba(255,255,255,.14); font-size:15.5px;
+  }
+  .dining-list li span:last-child{color:var(--brass); font-weight:500;}
+  @media(max-width:860px){ .dining-grid{grid-template-columns:1fr;} }
+
+  /* ---------- Events ---------- */
+  .events{background:var(--white);}
+  .events-grid{display:grid; grid-template-columns:1fr 1fr; gap:2px; background:var(--line); margin-top:10px;}
+  .event-panel{background:var(--white); padding:44px; position:relative;}
+  .event-panel h3{font-size:24px; margin-bottom:14px;}
+  .event-panel p{color:var(--ink-soft); font-size:15px; margin-bottom:22px;}
+  .event-panel img{aspect-ratio:16/10; object-fit:cover; margin-bottom:24px;}
+  @media(max-width:760px){ .events-grid{grid-template-columns:1fr;} }
+
+  /* Enquiry form */
+  .enquiry{background:var(--paper-deep); padding:50px; margin-top:2px;}
+  .enquiry h3{font-size:22px; margin-bottom:6px;}
+  .enquiry p{color:var(--ink-soft); font-size:14.5px; margin-bottom:28px;}
+  .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .form-grid .full{grid-column:1/-1;}
+  .form-field label{display:block; font-size:12px; text-transform:uppercase; letter-spacing:.07em; color:var(--brass); font-weight:600; margin-bottom:6px;}
+  .form-field input, .form-field select, .form-field textarea{
+    width:100%; border:1px solid var(--line); background:var(--white);
+    padding:12px 14px; font-family:'IBM Plex Sans',sans-serif; font-size:14.5px; color:var(--ink);
+  }
+  .form-field textarea{resize:vertical; min-height:90px;}
+  .form-field input:focus, .form-field select:focus, .form-field textarea:focus{outline:2px solid var(--terracotta); outline-offset:1px; border-color:var(--terracotta);}
+  .enquiry .btn{margin-top:6px; border-radius:0; cursor:pointer; font-family:inherit;}
+  @media(max-width:640px){ .enquiry{padding:32px 24px;} .form-grid{grid-template-columns:1fr;} }
+
+  /* ---------- Discover ---------- */
+  .discover{background:var(--forest); color:var(--paper);}
+  .discover .eyebrow{color:#D8C98F;}
+  .discover .eyebrow::before{background:#D8C98F;}
+  .discover .section-head p{color:#D7E0D2;}
+  .discover-note{
+    font-size:13.5px; color:#C7D4C1; border-left:2px solid var(--brass); padding-left:14px; margin-bottom:40px; max-width:560px;
+  }
+  .poi-row{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .poi{border-top:1px solid rgba(255,255,255,.25); padding-top:16px;}
+  .poi .dist{font-family:'Fraunces',serif; font-size:22px; color:var(--brass);}
+  .poi .name{font-size:14.5px; margin-top:6px;}
+  @media(max-width:860px){ .poi-row{grid-template-columns:repeat(2,1fr);} }
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--paper);}
+  .gal-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:180px; gap:8px;
+  }
+  .gal-grid img{width:100%; height:100%; object-fit:cover;}
+  .gal-grid .span2{grid-column:span 2; grid-row:span 2;}
+  @media(max-width:760px){
+    .gal-grid{grid-template-columns:repeat(2,1fr); grid-auto-rows:140px;}
+    .gal-grid .span2{grid-column:span 2; grid-row:span 1;}
+  }
+
+  /* ---------- Testimonials ---------- */
+  .testimonials{background:var(--white);}
+  .t-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:40px;}
+  .t-card{border-top:2px solid var(--terracotta); padding-top:20px;}
+  .t-card p{font-size:15.5px; color:var(--ink); font-style:italic;}
+  .t-card .src{margin-top:14px; font-size:12.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.06em;}
+  @media(max-width:860px){ .t-grid{grid-template-columns:1fr; gap:30px;} }
+
+  /* ---------- About ---------- */
+  .about{background:var(--paper-deep);}
+  .about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:center;}
+  .about-grid img{aspect-ratio:4/5; object-fit:cover; width:100%;}
+  @media(max-width:860px){ .about-grid{grid-template-columns:1fr;} .about-grid .imgwrap{order:2;} }
+
+  /* ---------- Location / Contact ---------- */
+  .location{background:var(--ink); color:var(--paper);}
+  .location .eyebrow{color:var(--brass);}
+  .location .eyebrow::before{background:var(--brass);}
+  .loc-grid{display:grid; grid-template-columns:1fr 1fr; gap:2px; background:rgba(255,255,255,.1); margin-top:10px;}
+  .loc-panel{background:var(--ink); padding:44px;}
+  .loc-panel h3{color:var(--paper); font-size:20px; margin-bottom:20px;}
+  .loc-panel .row{display:flex; gap:14px; padding:12px 0; border-bottom:1px solid rgba(255,255,255,.12); font-size:14.5px;}
+  .loc-panel .row .k{width:90px; color:var(--brass); text-transform:uppercase; font-size:12px; letter-spacing:.06em; font-weight:600; flex-shrink:0;}
+  .loc-panel .row a{color:var(--paper); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.4);}
+  .map-embed{width:100%; height:100%; min-height:320px; border:0; filter:grayscale(.2) contrast(1.05);}
+  @media(max-width:760px){ .loc-grid{grid-template-columns:1fr;} .map-embed{min-height:280px;} }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta{
+    background:var(--terracotta); color:var(--white); text-align:center; padding:100px 0;
+  }
+  .final-cta h2{color:var(--white); font-size:clamp(30px,4.4vw,46px);}
+  .final-cta p{color:#F7E3D8; margin:18px auto 34px; max-width:480px;}
+  .final-cta .btn{background:var(--white); color:var(--terracotta); border-color:var(--white);}
+  .final-cta .btn:hover{background:transparent; color:var(--white);}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink); color:#B9AF9A; padding:70px 0 30px;}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:50px; border-bottom:1px solid rgba(255,255,255,.1);}
+  .foot-grid h4{color:var(--paper); font-family:'Fraunces',serif; font-weight:500; font-size:15px; margin-bottom:18px;}
+  .foot-grid p{font-size:14px; line-height:1.7;}
+  .foot-grid ul{list-style:none; padding:0; margin:0;}
+  .foot-grid li{margin-bottom:10px;}
+  .foot-grid a{color:#B9AF9A; text-decoration:none; font-size:14px;}
+  .foot-grid a:hover{color:var(--brass);}
+  .foot-logo{font-family:'Fraunces',serif; font-size:19px; color:var(--paper); margin-bottom:14px; display:block;}
+  .foot-bottom{
+    padding-top:28px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px;
+    font-size:12.5px;
+  }
+  .foot-bottom a{color:#B9AF9A; text-decoration:none; margin-left:18px;}
+  @media(max-width:760px){ .foot-grid{grid-template-columns:1fr 1fr; gap:34px;} }
+  @media(max-width:480px){ .foot-grid{grid-template-columns:1fr;} }
+
+  .sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--terracotta); outline-offset:2px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader">
+  <div class="wrap">
+    <a href="#top" class="logo">Das Berliner<em>.</em></a>
+    <nav class="primary" id="primaryNav">
+      <a href="#rooms">Rooms</a>
+      <a href="#dining">Dining</a>
+      <a href="#events">Events</a>
+      <a href="#discover">Discover</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#book" class="btn">Book Now</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div id="top" class="hero">
+  <div class="hero-img" role="img" aria-label="Garden grounds of Das Berliner Hotel in Bulenga, Kampala"></div>
+  <div class="hero-brace" aria-hidden="true">
+    <svg viewBox="0 0 720 220" fill="none">
+      <path d="M20 20 L360 130 L700 20" stroke="#A67C3D" stroke-width="1.5"/>
+      <path d="M20 200 L360 90 L700 200" stroke="#A67C3D" stroke-width="1.5"/>
+      <line x1="360" y1="130" x2="360" y2="90" stroke="#A67C3D" stroke-width="1.5"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <div class="wrap">
+      <div class="eyebrow">Bulenga · Kampala · Uganda</div>
+      <h1>A German hand,<br><em>a Kampala welcome.</em></h1>
+      <p class="lede">Garden cottages, quiet grounds and easy reach of the Entebbe Expressway — Das Berliner Hotel is a peaceful, German-inspired base on the edge of the city.</p>
+      <div class="hero-ctas">
+        <a href="#book" class="btn">Book Your Stay</a>
+        <a href="#rooms" class="btn btn-outline" style="border-color:var(--white); color:var(--white);">Explore The Hotel</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ BOOKING BAR ============ -->
+<div class="booking-bar" id="book">
+  <form class="wrap" onsubmit="return false;">
+    <div class="bfield">
+      <label for="checkin">Check-in</label>
+      <input type="date" id="checkin" name="checkin" required>
+    </div>
+    <div class="bfield">
+      <label for="checkout">Check-out</label>
+      <input type="date" id="checkout" name="checkout" required>
+    </div>
+    <div class="bfield">
+      <label for="guests">Guests</label>
+      <select id="guests" name="guests">
+        <option>1 Adult</option><option selected>2 Adults</option><option>3 Adults</option><option>4 Adults</option>
+      </select>
+    </div>
+    <div class="bfield">
+      <label for="roomcount">Rooms</label>
+      <select id="roomcount" name="roomcount">
+        <option selected>1 Room</option><option>2 Rooms</option><option>3 Rooms</option>
+      </select>
+    </div>
+    <button type="submit" class="btn">Check Availability</button>
+  </form>
+</div>
+<!--
+  INTEGRATION NOTE: this form is a static placeholder — no booking engine is
+  connected yet. Wire the submit handler to a BookingProvider / AvailabilityService
+  (see project notes) once a real engine (e.g. a channel-manager-linked booking
+  API) is selected. Do not present this as a live availability check to guests
+  until that integration exists.
+-->
+
+<!-- ============ INTRO ============ -->
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div>
+      <div class="eyebrow">Willkommen</div>
+      <h2 style="margin-top:16px; font-size:clamp(28px,4vw,42px);">Named for Berlin, rooted in Bulenga.</h2>
+      <p style="color:var(--ink-soft); margin-top:20px; font-size:16.5px;">
+        Das Berliner Hotel sits eight kilometres along the Kampala–Mityana Road, a
+        short run from the start of the Entebbe Expressway and the northern bypass —
+        close enough to the city for business, far enough from it for quiet. The
+        hotel's German name and touches of European detail meet a distinctly
+        Ugandan setting: gardens, open-air dining and grounds built for gathering.
+      </p>
+      <div class="fact-row">
+        <div class="fact"><span class="num">62–63</span><span class="lbl">Rooms &amp; Cottages*</span></div>
+        <div class="fact"><span class="num">5</span><span class="lbl">Room Categories</span></div>
+        <div class="fact"><span class="num">24/7</span><span class="lbl">Front Desk &amp; Events</span></div>
+        <div class="fact"><span class="num">9.7</span><span class="lbl">Guest Rating†</span></div>
+      </div>
+      <p style="font-size:12.5px; color:var(--ink-soft); margin-top:22px; font-style:italic;">
+        *Room count varies across current listings — confirm exact figure with the property before publishing.
+        †Based on a small early review sample; refresh once more reviews are in.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521783988139-89397d761dce?auto=format&fit=crop&w=900&q=80" alt="Garden pathway and seating area at Das Berliner Hotel">
+  </div>
+</section>
+
+<div class="divider" style="background:var(--paper);" aria-hidden="true">
+  <svg viewBox="0 0 1180 70" preserveAspectRatio="none"><polyline points="0,10 295,60 590,10 885,60 1180,10" fill="none" stroke="#D9C9A8" stroke-width="1.5"/></svg>
+</div>
+
+<!-- ============ ROOMS ============ -->
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Rooms &amp; Suites</div>
+      <h2>Five ways to stay.</h2>
+      <p>Each category is set around a private living area and garden view. Rates and live availability require the hotel's booking engine — use Check Availability above or enquire directly.</p>
+    </div>
+
+    <div class="room-grid">
+      <article class="room-card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80" alt="Single Cottage bedroom with garden view"></div>
+        <div class="body">
+          <h3>Single Cottage</h3>
+          <div class="room-meta"><span>1 Guest</span><span>Double Bed</span></div>
+          <p>A compact, garden-facing room built for solo travellers — quiet, simple, and close to everything the grounds offer.</p>
+          <div class="links"><a href="#contact">View Room</a><a href="#book">Book Now</a></div>
+        </div>
+      </article>
+      <article class="room-card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=700&q=80" alt="Deluxe Room interior"></div>
+        <div class="body">
+          <h3>Deluxe Room</h3>
+          <div class="room-meta"><span>2 Guests</span><span>Balcony</span></div>
+          <p>A step up in space, with a private balcony and sitting area — a comfortable base for business or leisure stays.</p>
+          <div class="links"><a href="#contact">View Room</a><a href="#book">Book Now</a></div>
+        </div>
+      </article>
+      <article class="room-card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=80" alt="Deluxe Cottage living room"></div>
+        <div class="body">
+          <h3>Deluxe Cottage</h3>
+          <div class="room-meta"><span>2 Guests</span><span>Living Room</span></div>
+          <p>A standalone cottage with an attached living room — more separation, more privacy, same garden setting.</p>
+          <div class="links"><a href="#contact">View Room</a><a href="#book">Book Now</a></div>
+        </div>
+      </article>
+      <article class="room-card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1566195992011-5f6b21e539aa?auto=format&fit=crop&w=700&q=80" alt="Family Cottage with additional sleeping space"></div>
+        <div class="body">
+          <h3>Family Cottage</h3>
+          <div class="room-meta"><span>Up to 4 Guests</span><span>Two Rooms</span></div>
+          <p>Extra sleeping space for families or small groups travelling together, without losing the cottage's privacy.</p>
+          <div class="links"><a href="#contact">View Room</a><a href="#book">Book Now</a></div>
+        </div>
+      </article>
+      <article class="room-card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80" alt="Executive Cottage suite"></div>
+        <div class="body">
+          <h3>Executive Cottage</h3>
+          <div class="room-meta"><span>2 Guests</span><span>Work Desk</span></div>
+          <p>The hotel's most spacious category — a dedicated desk and lounge area for extended business stays.</p>
+          <div class="links"><a href="#contact">View Room</a><a href="#book">Book Now</a></div>
+        </div>
+      </article>
+      <article class="room-card" style="display:flex; align-items:center; justify-content:center; background:var(--ink);">
+        <div class="body" style="text-align:center;">
+          <div class="eyebrow" style="justify-content:center; color:var(--brass);">All Categories</div>
+          <h3 style="color:var(--white); margin-top:10px;">See every room</h3>
+          <p style="color:#C9BFA9;">Full specs, photos and floor detail once confirmed with the property.</p>
+          <a href="#contact" class="btn" style="margin-top:8px;">Enquire</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="confirm-note">All room descriptions are drafted from public listing summaries. <strong>[CONTENT TO CONFIRM]</strong> — exact square footage, bed configurations and rates should be verified with the hotel before this copy goes live.</p>
+  </div>
+</section>
+
+<div class="divider" style="background:var(--ink);" aria-hidden="true">
+  <svg viewBox="0 0 1180 70" preserveAspectRatio="none"><polyline points="0,60 295,10 590,60 885,10 1180,60" fill="none" stroke="#A67C3D" stroke-width="1.5"/></svg>
+</div>
+
+<!-- ============ DINING ============ -->
+<section class="dining" id="dining">
+  <div class="wrap dining-grid">
+    <div>
+      <div class="eyebrow">Dining</div>
+      <h2 style="margin-top:16px; color:var(--paper); font-size:clamp(28px,4vw,42px);">Restaurant &amp; garden bar.</h2>
+      <p style="margin-top:18px; color:#C9BFA9; font-size:16px;">
+        Breakfast is included with every stay, served buffet or à la carte depending
+        on occupancy. The bar and outdoor eating areas are open through the evening
+        — a recurring note in guest reviews is how relaxed the outdoor setting feels
+        after a day in the city.
+      </p>
+      <ul class="dining-list">
+        <li><span>Breakfast</span><span>Included, daily</span></li>
+        <li><span>Restaurant</span><span>Buffet &amp; à la carte</span></li>
+        <li><span>Bar &amp; Terrace</span><span>Evenings</span></li>
+        <li><span>Private Dining</span><span>By arrangement for events</span></li>
+      </ul>
+      <p style="font-size:12.5px; color:#9B927B; margin-top:20px; font-style:italic;">Menu, hours and private-dining minimums: [CONTENT TO CONFIRM] with the hotel.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Outdoor dining terrace and garden bar">
+  </div>
+</section>
+
+<!-- ============ EVENTS & WEDDINGS ============ -->
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Events &amp; Weddings</div>
+      <h2>Grounds built for gathering.</h2>
+      <p>Indoor and outdoor function space, available around the clock, with the garden doubling as a natural wedding venue.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding:0;">
+    <div class="events-grid">
+      <div class="event-panel">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Outdoor event space with seating">
+        <h3>Meetings &amp; Conferences</h3>
+        <p>Indoor and outdoor meeting venues with ample parking, available 24 hours a day for conferences, workshops and corporate off-sites.</p>
+        <a href="#event-form" class="btn btn-outline">Plan Your Event</a>
+      </div>
+      <div class="event-panel">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80" alt="Garden set up for a wedding celebration">
+        <h3>Weddings</h3>
+        <p>A dedicated team coordinates ceremony, reception and catering in the hotel's garden setting, from intimate gatherings to larger celebrations.</p>
+        <a href="#event-form" class="btn btn-outline">Enquire About Weddings</a>
+      </div>
+    </div>
+    <div class="enquiry" id="event-form">
+      <h3>Tell us about your event</h3>
+      <p>We'll reply with availability, capacity and next steps. No package pricing is published — every event is quoted individually.</p>
+      <form class="form-grid" onsubmit="return false;">
+        <div class="form-field"><label for="ename">Name</label><input id="ename" required></div>
+        <div class="form-field"><label for="ecompany">Company (optional)</label><input id="ecompany"></div>
+        <div class="form-field"><label for="eemail">Email</label><input id="eemail" type="email" required></div>
+        <div class="form-field"><label for="ephone">Phone</label><input id="ephone" type="tel"></div>
+        <div class="form-field">
+          <label for="etype">Event Type</label>
+          <select id="etype"><option>Wedding</option><option>Conference / Meeting</option><option>Private Celebration</option><option>Other</option></select>
+        </div>
+        <div class="form-field"><label for="edate">Preferred Date</label><input id="edate" type="date"></div>
+        <div class="form-field"><label for="eguests">Number of Guests</label><input id="eguests" type="number" min="1"></div>
+        <div class="form-field">
+          <label for="eroom">Preferred Setup</label>
+          <select id="eroom"><option>Not sure yet</option><option>Indoor</option><option>Outdoor / Garden</option><option>Both</option></select>
+        </div>
+        <div class="form-field full"><label for="emsg">Message</label><textarea id="emsg" placeholder="Tell us more about what you're planning"></textarea></div>
+        <div class="full"><button type="submit" class="btn">Send Enquiry</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCOVER ============ -->
+<section class="discover" id="discover">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Discover Kampala</div>
+      <h2 style="color:var(--paper);">Beyond the gate.</h2>
+      <p>The hotel sits within reach of several of Kampala's landmark sites — all independent attractions, not hotel-run excursions.</p>
+    </div>
+    <p class="discover-note">These are nearby points of interest, not experiences organised or guided by the hotel. Distances are approximate, drawn from third-party travel listings.</p>
+    <div class="poi-row">
+      <div class="poi"><span class="dist">2.7 km</span><div class="name">Rubaga Cathedral</div></div>
+      <div class="poi"><span class="dist">4.5 km</span><div class="name">Namirembe Cathedral</div></div>
+      <div class="poi"><span class="dist">3.8 km</span><div class="name">Kabaka's Palace</div></div>
+      <div class="poi"><span class="dist">550 m</span><div class="name">Nateete Market</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Gallery</div>
+      <h2>The grounds, in view.</h2>
+    </div>
+    <div class="gal-grid">
+      <img class="span2" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Hotel exterior view among gardens">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=500&q=80" alt="Cottage bedroom interior">
+      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=500&q=80" alt="Room seating area">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=500&q=80" alt="Outdoor dining terrace">
+      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=500&q=80" alt="Event and garden space">
+      <img class="span2" src="https://images.unsplash.com/photo-1521783988139-89397d761dce?auto=format&fit=crop&w=900&q=80" alt="Garden pathway at the hotel">
+    </div>
+    <p class="confirm-note">Photography above is temporary Unsplash placeholder imagery. Swap in verified property photographs before launch — placeholders must never ship as final content.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">In Guests' Words</div>
+      <h2>What visitors have said.</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <p>An oasis on Kampala's north-west outskirts, praised for its peace, quiet and safety, with outdoor bars and eating areas guests said they loved.</p>
+        <div class="src">— Guest review, Booking.com</div>
+      </div>
+      <div class="t-card">
+        <p>Guests describe well-trained, attentive staff and a manager who is consistently available to help.</p>
+        <div class="src">— Guest review, Booking.com</div>
+      </div>
+      <div class="t-card">
+        <p>Visitors note spacious rooms with comfortable bedding, and a hotel one reviewer called a peaceful, affordable getaway from the busy city.</p>
+        <div class="src">— Guest reviews, Booking.com &amp; Tripadvisor</div>
+      </div>
+    </div>
+    <p class="confirm-note">Paraphrased from public guest reviews (Booking.com, Tripadvisor). Replace with the hotel's own selected, attributed quotes once available — do not publish invented testimonials.</p>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="imgwrap">
+      <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Hotel entrance and grounds">
+    </div>
+    <div>
+      <div class="eyebrow">About</div>
+      <h2 style="margin-top:16px; font-size:clamp(28px,4vw,42px);">A hotel that takes its name seriously.</h2>
+      <p style="color:var(--ink-soft); margin-top:20px; font-size:16px;">
+        Das Berliner Hotel takes its identity from Berlin, carried through into a
+        Ugandan setting on the Kampala–Mityana Road. It's positioned for the mix of
+        travellers who pass through this corridor: business guests moving between
+        Kampala and Entebbe, wedding parties looking for garden grounds, and
+        travellers who'd rather stay somewhere quieter than the city centre.
+      </p>
+      <p style="color:var(--ink-soft); margin-top:16px; font-size:16px;">
+        The property is managed day-to-day by an on-site team; guests consistently
+        mention attentive, personal service as one of the hotel's strengths.
+      </p>
+      <p style="font-size:12.5px; color:var(--ink-soft); margin-top:20px; font-style:italic;">
+        Company history, ownership and founding details: [CONTENT TO CONFIRM] — no verified public record found during research.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION / CONTACT ============ -->
+<section class="location" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Location &amp; Contact</div>
+      <h2 style="color:var(--paper);">Find us on the Mityana Road.</h2>
+    </div>
+  </div>
+  <div class="wrap" style="padding:0;">
+    <div class="loc-grid">
+      <div class="loc-panel">
+        <h3>Reach the hotel</h3>
+        <div class="row"><span class="k">Address</span><span>8km Kampala–Mityana Road, Bulenga, Kampala, Uganda</span></div>
+        <div class="row"><span class="k">Phone</span><a href="tel:+256200960121">+256 200 960 121</a></div>
+        <div class="row"><span class="k">Email</span><a href="mailto:info@dasberlinerhotel.com">info@dasberlinerhotel.com</a></div>
+        <div class="row"><span class="k">Directions</span><a href="https://maps.app.goo.gl/wta68EB1MSwe4RP77" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+        <div class="row" style="border-bottom:none;"><span class="k">Nearby</span><span>1 km from the start of the Entebbe Expressway; near Kigagga Taxi Park</span></div>
+      </div>
+      <iframe class="map-embed" title="Das Berliner Hotel location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Das+Berliner+Hotel,+Bulenga,+Kampala,+Uganda&output=embed">
+      </iframe>
+    </div>
+
+    <div class="enquiry">
+      <h3>General &amp; reservations enquiries</h3>
+      <p>For stays, group bookings or anything not covered above.</p>
+      <form class="form-grid" onsubmit="return false;">
+        <div class="form-field"><label for="cname">Name</label><input id="cname" required></div>
+        <div class="form-field"><label for="cemail">Email</label><input id="cemail" type="email" required></div>
+        <div class="form-field">
+          <label for="creason">Enquiry Type</label>
+          <select id="creason"><option>Reservations</option><option>General Enquiries</option><option>Events</option></select>
+        </div>
+        <div class="form-field"><label for="cphone">Phone (optional)</label><input id="cphone" type="tel"></div>
+        <div class="form-field full"><label for="cmsg">Message</label><textarea id="cmsg" required></textarea></div>
+        <div class="full"><button type="submit" class="btn">Send Message</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="wrap">
+    <h2>Your Bulenga stay starts here.</h2>
+    <p>Quiet grounds, a short run from the airport corridor, and a team known for looking after guests personally.</p>
+    <a href="#book" class="btn">Book Your Stay</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">Das Berliner Hotel</span>
+        <p>A German-inspired hotel in Bulenga, on the edge of Kampala, Uganda — garden rooms, event grounds and a quiet base near the Entebbe Expressway.</p>
+      </div>
+      <div>
+        <h4>Stay</h4>
+        <ul>
+          <li><a href="#rooms">Rooms &amp; Suites</a></li>
+          <li><a href="#book">Booking</a></li>
+          <li><a href="#events">Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Discover</h4>
+        <ul>
+          <li><a href="#dining">Dining</a></li>
+          <li><a href="#discover">Kampala</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>8km Kampala–Mityana Road, Bulenga, Kampala, Uganda</li>
+          <li><a href="tel:+256200960121">+256 200 960 121</a></li>
+          <li><a href="mailto:info@dasberlinerhotel.com">info@dasberlinerhotel.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Das Berliner Hotel. All rights reserved.</span>
+      <span><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Header scroll state
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  document.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', () => {
+    const open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+  });
+  primaryNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    primaryNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Scroll reveal
+  const revealTargets = document.querySelectorAll('.room-card, .event-panel, .t-card, .poi, .fact');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.style.transition = 'opacity .6s ease, transform .6s ease';
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold:0.15});
+  revealTargets.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(18px)';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>
