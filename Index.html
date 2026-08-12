@@ -173,19 +173,66 @@
     background:var(--ink);
     overflow:hidden;
   }
-  .hero-img{
+  .hero-slideshow{
+    position:absolute; inset:0; overflow:hidden;
+  }
+  .hero-slide{
     position:absolute; inset:0;
-    background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=80') center/cover;
-    animation:kb 26s ease-in-out infinite alternate;
+    background-size:cover; background-position:center;
+    opacity:0; z-index:0;
+    transform:scale(1.06);
+    transition:opacity 1.4s ease;
+    animation:kb 15s ease-in-out infinite alternate;
+    animation-play-state:paused;
+  }
+  .hero-slide.active{
+    opacity:1; z-index:1;
+    animation-play-state:running;
   }
   @keyframes kb{
-    0%{transform:scale(1.02) translate(0,0);}
-    100%{transform:scale(1.14) translate(-1.5%,-1%);}
+    0%{transform:scale(1.04) translate(0,0);}
+    100%{transform:scale(1.16) translate(-1.5%,-1%);}
   }
   .hero::after{
     content:"";
-    position:absolute; inset:0;
+    position:absolute; inset:0; z-index:1;
     background:linear-gradient(180deg, rgba(36,32,27,.35) 0%, rgba(36,32,27,.15) 40%, rgba(36,32,27,.88) 100%);
+  }
+  .hero-controls{
+    position:absolute; z-index:4; left:0; right:0; bottom:30px;
+    display:flex; align-items:center; justify-content:center; gap:18px;
+  }
+  .hero-dots{display:flex; gap:9px;}
+  .hero-dot{
+    width:8px; height:8px; border-radius:50%;
+    background:rgba(255,255,255,.4); border:none; padding:0; cursor:pointer;
+    transition:background .3s ease, transform .3s ease;
+  }
+  .hero-dot.active{background:var(--brass); transform:scale(1.3);}
+  .hero-dot:hover{background:rgba(255,255,255,.75);}
+  .hero-playpause{
+    width:30px; height:30px; border-radius:50%;
+    border:1px solid rgba(255,255,255,.5); background:rgba(0,0,0,.15);
+    color:var(--white); display:flex; align-items:center; justify-content:center;
+    cursor:pointer; padding:0; margin-left:6px; flex-shrink:0;
+  }
+  .hero-playpause:hover{border-color:var(--brass); color:var(--brass);}
+  .hero-playpause svg{width:12px; height:12px;}
+  .hero-arrow{
+    position:absolute; z-index:4; top:50%; transform:translateY(-50%);
+    width:44px; height:44px; border-radius:50%;
+    background:rgba(36,32,27,.28); border:1px solid rgba(255,255,255,.3);
+    color:var(--white); display:flex; align-items:center; justify-content:center;
+    cursor:pointer; transition:background .25s ease, border-color .25s ease;
+  }
+  .hero-arrow:hover{background:rgba(36,32,27,.55); border-color:var(--brass);}
+  .hero-arrow.prev{left:22px;}
+  .hero-arrow.next{right:22px;}
+  .hero-arrow svg{width:18px; height:18px;}
+  @media(max-width:640px){
+    .hero-arrow{width:36px; height:36px;}
+    .hero-arrow.prev{left:12px;} .hero-arrow.next{right:12px;}
+    .hero-controls{bottom:20px;}
   }
   .hero-brace{
     position:absolute; top:60px; left:50%; transform:translateX(-50%);
@@ -443,7 +490,24 @@
 
 <!-- ============ HERO ============ -->
 <div id="top" class="hero">
-  <div class="hero-img" role="img" aria-label="Garden grounds of Das Berliner Hotel in Bulenga, Kampala"></div>
+  <div class="hero-slideshow" id="heroSlideshow" role="region" aria-label="Photos of Das Berliner Hotel" aria-roledescription="carousel">
+    <div class="hero-slide active" data-index="0" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 1 of 8: Hotel exterior among the gardens" aria-hidden="false"></div>
+    <div class="hero-slide" data-index="1" style="background-image:url('https://images.unsplash.com/photo-1521783988139-89397d761dce?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 2 of 8: Garden pathway and seating" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="2" style="background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 3 of 8: Cottage bedroom with garden view" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="3" style="background-image:url('https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 4 of 8: Deluxe Room interior" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="4" style="background-image:url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 5 of 8: Deluxe Cottage living room" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="5" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 6 of 8: Outdoor dining terrace" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="6" style="background-image:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 7 of 8: Garden event and wedding space" aria-hidden="true"></div>
+    <div class="hero-slide" data-index="7" style="background-image:url('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1800&q=80');" role="group" aria-roledescription="slide" aria-label="Slide 8 of 8: Hotel entrance and grounds" aria-hidden="true"></div>
+  </div>
+
+  <button class="hero-arrow prev" id="heroPrev" aria-label="Previous photo" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="hero-arrow next" id="heroNext" aria-label="Next photo" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+
   <div class="hero-brace" aria-hidden="true">
     <svg viewBox="0 0 720 220" fill="none">
       <path d="M20 20 L360 130 L700 20" stroke="#A67C3D" stroke-width="1.5"/>
@@ -461,6 +525,23 @@
         <a href="#rooms" class="btn btn-outline" style="border-color:var(--white); color:var(--white);">Explore The Hotel</a>
       </div>
     </div>
+  </div>
+
+  <div class="hero-controls">
+    <div class="hero-dots" id="heroDots" role="tablist" aria-label="Choose photo">
+      <button class="hero-dot active" role="tab" aria-selected="true" aria-label="Show slide 1" data-goto="0" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 2" data-goto="1" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 3" data-goto="2" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 4" data-goto="3" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 5" data-goto="4" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 6" data-goto="5" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 7" data-goto="6" type="button"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Show slide 8" data-goto="7" type="button"></button>
+    </div>
+    <button class="hero-playpause" id="heroPlayPause" aria-label="Pause slideshow" type="button">
+      <svg id="heroPauseIcon" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+      <svg id="heroPlayIcon" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M7 5l12 7-12 7z"/></svg>
+    </button>
   </div>
 </div>
 
@@ -856,6 +937,75 @@
 </footer>
 
 <script>
+  // ---------- Hero sliding gallery ----------
+  (function(){
+    const slides = Array.from(document.querySelectorAll('.hero-slide'));
+    const dots = Array.from(document.querySelectorAll('.hero-dot'));
+    const prevBtn = document.getElementById('heroPrev');
+    const nextBtn = document.getElementById('heroNext');
+    const playPauseBtn = document.getElementById('heroPlayPause');
+    const pauseIcon = document.getElementById('heroPauseIcon');
+    const playIcon = document.getElementById('heroPlayIcon');
+    const slideshow = document.getElementById('heroSlideshow');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0;
+    let playing = !reduceMotion;
+    let timer = null;
+    const INTERVAL = 5500;
+
+    function show(index){
+      slides[current].classList.remove('active');
+      slides[current].setAttribute('aria-hidden','true');
+      dots[current].classList.remove('active');
+      dots[current].setAttribute('aria-selected','false');
+      current = (index + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      slides[current].setAttribute('aria-hidden','false');
+      dots[current].classList.add('active');
+      dots[current].setAttribute('aria-selected','true');
+    }
+    function next(){ show(current + 1); }
+    function prev(){ show(current - 1); }
+    function startTimer(){
+      stopTimer();
+      if(playing){ timer = setInterval(next, INTERVAL); }
+    }
+    function stopTimer(){ if(timer){ clearInterval(timer); timer = null; } }
+    function setPlaying(state){
+      playing = state;
+      pauseIcon.style.display = playing ? 'block' : 'none';
+      playIcon.style.display = playing ? 'none' : 'block';
+      playPauseBtn.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+      if(playing){ startTimer(); } else { stopTimer(); }
+    }
+
+    nextBtn.addEventListener('click', () => { next(); startTimer(); });
+    prevBtn.addEventListener('click', () => { prev(); startTimer(); });
+    dots.forEach(dot => dot.addEventListener('click', () => {
+      show(parseInt(dot.dataset.goto, 10));
+      startTimer();
+    }));
+    playPauseBtn.addEventListener('click', () => setPlaying(!playing));
+
+    // Pause on hover/focus so it never distracts mid-read
+    slideshow.addEventListener('mouseenter', stopTimer);
+    slideshow.addEventListener('mouseleave', () => { if(playing) startTimer(); });
+    slideshow.addEventListener('focusin', stopTimer);
+    slideshow.addEventListener('focusout', () => { if(playing) startTimer(); });
+
+    // Touch swipe
+    let touchStartX = null;
+    slideshow.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, {passive:true});
+    slideshow.addEventListener('touchend', e => {
+      if(touchStartX === null) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if(Math.abs(dx) > 40){ dx > 0 ? prev() : next(); startTimer(); }
+      touchStartX = null;
+    }, {passive:true});
+
+    setPlaying(playing);
+  })();
+
   // Header scroll state
   const header = document.getElementById('siteHeader');
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
