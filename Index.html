@@ -181,7 +181,7 @@
     background-size:cover; background-position:center;
     opacity:0; z-index:0;
     transform:scale(1.06);
-    transition:opacity 1.4s ease;
+    transition:opacity 2s ease;
     animation:kb 15s ease-in-out infinite alternate;
     animation-play-state:paused;
   }
@@ -1041,9 +1041,9 @@
     }));
     playPauseBtn.addEventListener('click', () => setPlaying(!playing));
 
-    // Pause on hover/focus so it never distracts mid-read
-    slideshow.addEventListener('mouseenter', stopTimer);
-    slideshow.addEventListener('mouseleave', () => { if(playing) startTimer(); });
+    // Keyboard focus still pauses briefly (accessibility), but hovering
+    // the hero no longer stops autoplay — otherwise a resting cursor over
+    // the full-screen hero silently kills the "automatic" behavior.
     slideshow.addEventListener('focusin', stopTimer);
     slideshow.addEventListener('focusout', () => { if(playing) startTimer(); });
 
